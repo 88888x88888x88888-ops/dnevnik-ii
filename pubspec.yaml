@@ -1,0 +1,54 @@
+name: diary_app
+description: 100% Offline AI Personal Diary (Flutter + local llama.cpp/fllama)
+publish_to: 'none'
+version: 1.1.2+4
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.6.1
+
+  # Local DB & preferences
+  sqflite: ^2.4.1
+  shared_preferences: ^2.3.3
+  path_provider: ^2.1.4
+  path: ^1.9.0
+  uuid: ^4.5.1
+
+  # Network & SHA-256 verification
+  dio: ^5.7.0
+  crypto: ^3.0.6
+
+  # Local GGUF LLM inference (llama.cpp)
+  fllama_cpp:
+    git:
+      url: https://github.com/Telosnex/fllama.git
+
+  # Voice, photos & external links (updates)
+  speech_to_text: ^7.0.0
+  image_picker: ^1.1.2
+  url_launcher: ^6.3.1
+
+  # Local ZIP backups
+  archive: ^4.0.9
+  share_plus: ^13.3.1
+  file_picker: ^13.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.2
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
